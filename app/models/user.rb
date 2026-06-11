@@ -1,4 +1,5 @@
 class User < ApplicationRecord
+  has_one :teacher_profiles
   has_secure_password
 
   enum :role, {admin: 0, teacher: 1, student: 2}
